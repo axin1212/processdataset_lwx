@@ -1,0 +1,21 @@
+Metadata-Version: 2.4
+Name: ts_dataflow
+Version: 0.2.0
+Summary: 时间序列数据质量检测与填充工具集
+Home-page: 
+Author: 
+Author-email: 
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Requires-Python: >=3.7
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: chardet
+Requires-Dist: scikit-learn
+Requires-Dist: matplotlib
+Requires-Dist: pyarrow
+Dynamic: classifier
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
